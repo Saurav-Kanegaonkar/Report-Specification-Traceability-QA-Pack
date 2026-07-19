@@ -1,0 +1,13 @@
+report_id,report_name,business_domain,source_system,requirements_coverage_rate,avg_uat_pass_rate,report_accuracy_rate,escaped_defects,median_resolution_hours,risk_score,recommended_action
+COM-002,SLA Breach Register,Compliance,Workflow Queue,0.424,0.7702727272727273,0.82,6,28.0,57.8,Run defect replay against production-like extracts before signoff.
+OPS-002,Intake Backlog Monitor,Operations,Workflow Queue,0.467,0.48893333333333333,0.864,6,21.0,55.5,Run defect replay against production-like extracts before signoff.
+FIN-003,Budget Variance Detail,Finance,General Ledger,0.588,0.607764705882353,0.834,5,28.0,47.3,Run defect replay against production-like extracts before signoff.
+PRG-002,Case Status Exceptions,Program Ops,Case Management,0.593,0.6852962962962963,0.827,4,27.0,46.9,Add focused UAT cases for failed business rules and prompts.
+EXE-001,Executive KPI Book,Executive,Metric Mart,0.667,0.7500666666666667,0.857,3,31.0,44.5,Run defect replay against production-like extracts before signoff.
+OPS-001,Operations Staffing Coverage,Operations,Workforce,0.5,0.7361111111111112,0.854,3,27.0,44.1,Close traceability gaps before developer build starts.
+COM-001,Compliance Evidence Tracker,Compliance,Audit Repository,0.484,0.6586451612903226,0.918,4,21.0,43.6,Close traceability gaps before developer build starts.
+FIN-002,Vendor Payment Aging,Finance,Accounts Payable,0.294,0.701,0.87,2,22.0,43.1,Close traceability gaps before developer build starts.
+FIN-001,Federal Grant Expense Summary,Finance,Oracle Grants,0.543,0.7409782608695652,0.82,7,28.0,38.9,Run defect replay against production-like extracts before signoff.
+EXE-002,Regional Performance Pack,Executive,Metric Mart,0.467,0.7574444444444445,0.82,3,27.0,37.1,Close traceability gaps before developer build starts.
+PRG-001,Program Enrollment Snapshot,Program Ops,Eligibility,0.655,0.6466206896551724,0.828,3,31.0,36.6,Add focused UAT cases for failed business rules and prompts.
+PRG-003,Service Utilization Trend,Program Ops,Service Events,0.5,0.7834,0.92,0,20.0,33.5,Close traceability gaps before developer build starts.

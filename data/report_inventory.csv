@@ -1,0 +1,13 @@
+report_id,report_name,business_domain,cognos_version,source_system,refresh_cadence,business_criticality,active_users,current_runtime_seconds,last_certified_date,primary_stakeholder
+FIN-001,Federal Grant Expense Summary,Finance,Cognos 10,Oracle Grants,monthly,high,120,470,2026-06-02,Finance Director
+FIN-002,Vendor Payment Aging,Finance,Cognos 10,Accounts Payable,weekly,medium,110,305,2026-06-03,Finance Director
+FIN-003,Budget Variance Detail,Finance,Cognos 11,General Ledger,monthly,high,124,106,2026-06-04,Compliance Lead
+PRG-001,Program Enrollment Snapshot,Program Ops,Cognos 10,Eligibility,daily,high,38,156,2026-06-05,Program Manager
+PRG-002,Case Status Exceptions,Program Ops,Cognos 10,Case Management,daily,high,92,493,2026-06-06,Program Manager
+PRG-003,Service Utilization Trend,Program Ops,Cognos 11,Service Events,weekly,medium,105,407,2026-06-07,Program Manager
+COM-001,Compliance Evidence Tracker,Compliance,Cognos 10,Audit Repository,weekly,high,117,165,2026-06-08,Finance Director
+COM-002,SLA Breach Register,Compliance,Cognos 10,Workflow Queue,daily,high,167,343,2026-06-09,Finance Director
+EXE-001,Executive KPI Book,Executive,Cognos 11,Metric Mart,monthly,high,19,378,2026-06-10,Operations Director
+EXE-002,Regional Performance Pack,Executive,Cognos 10,Metric Mart,monthly,medium,175,420,2026-06-11,Finance Director
+OPS-001,Operations Staffing Coverage,Operations,Cognos 10,Workforce,weekly,medium,38,195,2026-06-12,Finance Director
+OPS-002,Intake Backlog Monitor,Operations,Cognos 11,Workflow Queue,daily,high,75,56,2026-06-13,Finance Director

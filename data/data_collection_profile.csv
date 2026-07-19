@@ -1,0 +1,37 @@
+collection_id,report_id,source_system,source_table,source_field,legacy_expression,required_expression,data_owner,profiling_issue_rate
+COL-001,PRG-001,Eligibility,audit_evidence,service_date,service_date_legacy_transform,service_date_modernized_rule_v2,Finance Data Steward,0.0113
+COL-002,EXE-001,Metric Mart,metric_snapshot,service_date,service_date_legacy_transform,service_date_modernized_rule_v4,Operations SME,0.1414
+COL-003,PRG-001,Eligibility,audit_evidence,evidence_flag,evidence_flag_legacy_transform,evidence_flag_modernized_rule_v2,Compliance Analyst,0.0681
+COL-004,FIN-001,Oracle Grants,metric_snapshot,expense_amount,expense_amount_legacy_transform,expense_amount_modernized_rule_v2,Operations SME,0.037
+COL-005,PRG-003,Service Events,fact_payment,case_status,case_status_legacy_transform,case_status_modernized_rule_v4,Program Data Steward,0.108
+COL-006,PRG-003,Service Events,fact_case,program_code,program_code_legacy_transform,program_code_modernized_rule_v3,Operations SME,0.0148
+COL-007,FIN-002,Accounts Payable,dim_program,region,region_legacy_transform,region_modernized_rule_v3,Compliance Analyst,0.02
+COL-008,FIN-001,Oracle Grants,audit_evidence,evidence_flag,evidence_flag_legacy_transform,evidence_flag_modernized_rule_v3,Finance Data Steward,0.0116
+COL-009,COM-001,Audit Repository,audit_evidence,program_code,program_code_legacy_transform,program_code_modernized_rule_v3,Compliance Analyst,0.0421
+COL-010,OPS-001,Workforce,audit_evidence,region,region_legacy_transform,region_modernized_rule_v2,Program Data Steward,0.0827
+COL-011,OPS-002,Workflow Queue,fact_case,program_code,program_code_legacy_transform,program_code_modernized_rule_v2,Program Data Steward,0.0971
+COL-012,PRG-002,Case Management,fact_payment,program_code,program_code_legacy_transform,program_code_modernized_rule_v2,Finance Data Steward,0.0922
+COL-013,COM-001,Audit Repository,fact_workflow,case_status,case_status_legacy_transform,case_status_modernized_rule_v2,Compliance Analyst,0.0426
+COL-014,FIN-003,General Ledger,dim_program,region,region_legacy_transform,region_modernized_rule_v2,Program Data Steward,0.0644
+COL-015,OPS-001,Workforce,metric_snapshot,case_status,case_status_legacy_transform,case_status_modernized_rule_v3,Finance Data Steward,0.149
+COL-016,EXE-002,Metric Mart,audit_evidence,expense_amount,expense_amount_legacy_transform,expense_amount_modernized_rule_v2,Program Data Steward,0.0979
+COL-017,FIN-003,General Ledger,fact_workflow,evidence_flag,evidence_flag_legacy_transform,evidence_flag_modernized_rule_v3,Compliance Analyst,0.0906
+COL-018,OPS-001,Workforce,metric_snapshot,service_date,service_date_legacy_transform,service_date_modernized_rule_v2,Compliance Analyst,0.2211
+COL-019,FIN-001,Oracle Grants,fact_case,service_date,service_date_legacy_transform,service_date_modernized_rule_v2,Compliance Analyst,0.039
+COL-020,COM-001,Audit Repository,fact_case,case_status,case_status_legacy_transform,case_status_modernized_rule_v3,Program Data Steward,0.0291
+COL-021,EXE-002,Metric Mart,fact_payment,region,region_legacy_transform,region_modernized_rule_v3,Operations SME,0.0462
+COL-022,COM-001,Audit Repository,fact_payment,evidence_flag,evidence_flag_legacy_transform,evidence_flag_modernized_rule_v2,Compliance Analyst,0.014
+COL-023,FIN-003,General Ledger,metric_snapshot,service_date,service_date_legacy_transform,service_date_modernized_rule_v2,Compliance Analyst,0.0169
+COL-024,OPS-002,Workflow Queue,audit_evidence,sla_days,sla_days_legacy_transform,sla_days_modernized_rule_v2,Operations SME,0.0503
+COL-025,PRG-003,Service Events,fact_payment,service_date,service_date_legacy_transform,service_date_modernized_rule_v4,Operations SME,0.0679
+COL-026,FIN-002,Accounts Payable,fact_case,client_id,client_id_legacy_transform,client_id_modernized_rule_v2,Program Data Steward,0.0263
+COL-027,OPS-001,Workforce,metric_snapshot,expense_amount,expense_amount_legacy_transform,expense_amount_modernized_rule_v2,Operations SME,0.0537
+COL-028,EXE-002,Metric Mart,fact_workflow,program_code,program_code_legacy_transform,program_code_modernized_rule_v4,Operations SME,0.0233
+COL-029,EXE-002,Metric Mart,audit_evidence,evidence_flag,evidence_flag_legacy_transform,evidence_flag_modernized_rule_v2,Compliance Analyst,0.0853
+COL-030,EXE-001,Metric Mart,metric_snapshot,client_id,client_id_legacy_transform,client_id_modernized_rule_v2,Finance Data Steward,0.1405
+COL-031,OPS-001,Workforce,metric_snapshot,case_status,case_status_legacy_transform,case_status_modernized_rule_v4,Compliance Analyst,0.0516
+COL-032,FIN-002,Accounts Payable,fact_workflow,case_status,case_status_legacy_transform,case_status_modernized_rule_v4,Program Data Steward,0.1003
+COL-033,COM-002,Workflow Queue,metric_snapshot,client_id,client_id_legacy_transform,client_id_modernized_rule_v2,Compliance Analyst,0.163
+COL-034,EXE-001,Metric Mart,audit_evidence,expense_amount,expense_amount_legacy_transform,expense_amount_modernized_rule_v3,Finance Data Steward,0.0746
+COL-035,OPS-001,Workforce,metric_snapshot,case_status,case_status_legacy_transform,case_status_modernized_rule_v2,Program Data Steward,0.0776
+COL-036,FIN-003,General Ledger,fact_payment,region,region_legacy_transform,region_modernized_rule_v4,Finance Data Steward,0.0929

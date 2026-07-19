@@ -1,0 +1,6 @@
+business_domain,reports,requirements,coverage_rate,uat_pass_rate,escaped_defects,avg_risk_score
+Compliance,2,64,0.454,0.714,10,50.7
+Operations,2,33,0.484,0.613,9,49.8
+Finance,3,97,0.475,0.683,14,43.1
+Executive,2,60,0.567,0.754,6,40.8
+Program Ops,3,66,0.583,0.705,7,39.0

@@ -1,0 +1,337 @@
+defect_id,requirement_id,report_id,severity,defect_type,detected_phase,escaped_to_production,opened_date,resolution_hours,owner,status
+DEF-0001,REQ-0142,EXE-002,medium,missing field,developer QA,False,2026-07-12,20,Program SME,in remediation
+DEF-0002,REQ-0105,EXE-002,medium,layout variance,spec review,False,2026-07-07,6,Data Engineer,closed
+DEF-0003,REQ-0278,OPS-001,medium,incorrect aggregation,UAT,False,2026-07-10,9,Data Engineer,closed
+DEF-0004,REQ-0228,COM-001,low,source reconciliation,spec review,False,2026-07-12,29,Data Engineer,in remediation
+DEF-0005,REQ-0033,FIN-001,high,missing field,developer QA,False,2026-07-14,35,QA Analyst,ready for retest
+DEF-0006,REQ-0211,FIN-001,critical,layout variance,production,True,2026-07-12,28,Data Engineer,ready for retest
+DEF-0007,REQ-0249,PRG-001,high,layout variance,UAT,False,2026-07-06,44,Program SME,ready for retest
+DEF-0008,REQ-0291,OPS-002,high,incorrect aggregation,BA testing,False,2026-07-02,37,Cognos Developer,ready for retest
+DEF-0009,REQ-0117,FIN-002,low,security scope,BA testing,False,2026-07-13,11,Data Engineer,open
+DEF-0010,REQ-0076,FIN-002,medium,prompt mismatch,BA testing,False,2026-07-04,16,Program SME,in remediation
+DEF-0011,REQ-0317,FIN-002,critical,incorrect aggregation,production,True,2026-07-06,41,QA Analyst,ready for retest
+DEF-0012,REQ-0094,FIN-001,high,incorrect aggregation,developer QA,False,2026-07-01,54,Cognos Developer,in remediation
+DEF-0013,REQ-0060,OPS-002,high,missing field,BA testing,False,2026-07-08,75,QA Analyst,in remediation
+DEF-0014,REQ-0226,OPS-002,low,prompt mismatch,BA testing,False,2026-07-05,23,Cognos Developer,in remediation
+DEF-0015,REQ-0288,FIN-003,low,source reconciliation,spec review,False,2026-07-14,20,Data Engineer,ready for retest
+DEF-0016,REQ-0076,FIN-002,low,prompt mismatch,UAT,False,2026-07-04,21,QA Analyst,in remediation
+DEF-0017,REQ-0274,FIN-003,low,prompt mismatch,production,True,2026-07-14,19,BA,open
+DEF-0018,REQ-0208,EXE-002,low,security scope,developer QA,False,2026-07-08,6,Program SME,ready for retest
+DEF-0019,REQ-0080,COM-001,medium,missing field,BA testing,False,2026-07-13,27,Data Engineer,closed
+DEF-0020,REQ-0149,PRG-003,medium,layout variance,developer QA,False,2026-07-02,20,QA Analyst,closed
+DEF-0021,REQ-0174,EXE-002,high,source reconciliation,spec review,False,2026-07-11,69,Program SME,open
+DEF-0022,REQ-0072,COM-002,low,source reconciliation,spec review,False,2026-07-10,40,Data Engineer,open
+DEF-0023,REQ-0206,EXE-002,medium,layout variance,developer QA,False,2026-07-08,12,Program SME,ready for retest
+DEF-0024,REQ-0048,COM-002,low,prompt mismatch,spec review,False,2026-07-14,4,QA Analyst,in remediation
+DEF-0025,REQ-0299,EXE-002,high,layout variance,developer QA,False,2026-07-04,29,Data Engineer,in remediation
+DEF-0026,REQ-0012,EXE-001,medium,missing field,UAT,False,2026-07-04,29,BA,closed
+DEF-0027,REQ-0100,EXE-002,medium,security scope,BA testing,False,2026-07-04,52,QA Analyst,open
+DEF-0028,REQ-0185,COM-002,medium,security scope,developer QA,False,2026-07-07,8,Program SME,ready for retest
+DEF-0029,REQ-0198,PRG-002,high,prompt mismatch,spec review,False,2026-07-02,38,Data Engineer,ready for retest
+DEF-0030,REQ-0180,COM-001,medium,prompt mismatch,UAT,False,2026-07-08,8,QA Analyst,open
+DEF-0031,REQ-0111,PRG-002,low,source reconciliation,UAT,False,2026-07-02,7,Program SME,closed
+DEF-0032,REQ-0148,OPS-001,low,incorrect aggregation,UAT,False,2026-07-01,27,Program SME,in remediation
+DEF-0033,REQ-0301,PRG-002,medium,layout variance,spec review,False,2026-07-07,14,Cognos Developer,in remediation
+DEF-0034,REQ-0156,FIN-002,high,security scope,BA testing,False,2026-07-13,49,BA,closed
+DEF-0035,REQ-0046,COM-002,high,missing field,production,True,2026-07-09,45,Program SME,ready for retest
+DEF-0036,REQ-0213,FIN-001,high,incorrect aggregation,UAT,False,2026-07-01,33,QA Analyst,in remediation
+DEF-0037,REQ-0103,EXE-002,low,incorrect aggregation,production,True,2026-07-05,19,Program SME,ready for retest
+DEF-0038,REQ-0284,PRG-001,medium,security scope,spec review,False,2026-07-01,42,Data Engineer,ready for retest
+DEF-0039,REQ-0253,PRG-001,medium,layout variance,UAT,False,2026-07-12,60,Cognos Developer,open
+DEF-0040,REQ-0002,EXE-002,low,incorrect aggregation,BA testing,False,2026-07-13,21,Data Engineer,closed
+DEF-0041,REQ-0064,PRG-001,low,source reconciliation,BA testing,False,2026-07-04,10,Program SME,in remediation
+DEF-0042,REQ-0252,PRG-001,medium,source reconciliation,developer QA,False,2026-07-07,42,BA,open
+DEF-0043,REQ-0142,EXE-002,medium,security scope,spec review,False,2026-07-05,39,QA Analyst,ready for retest
+DEF-0044,REQ-0298,EXE-002,low,security scope,UAT,False,2026-07-12,30,Data Engineer,closed
+DEF-0045,REQ-0062,PRG-001,high,prompt mismatch,spec review,False,2026-07-09,29,Data Engineer,in remediation
+DEF-0046,REQ-0298,EXE-002,medium,missing field,developer QA,False,2026-07-09,13,Data Engineer,closed
+DEF-0047,REQ-0070,COM-002,medium,prompt mismatch,production,True,2026-07-10,12,Cognos Developer,open
+DEF-0048,REQ-0140,EXE-002,medium,prompt mismatch,UAT,False,2026-07-12,34,Data Engineer,open
+DEF-0049,REQ-0149,PRG-003,low,prompt mismatch,spec review,False,2026-07-02,12,QA Analyst,in remediation
+DEF-0050,REQ-0094,FIN-001,medium,missing field,developer QA,False,2026-07-06,6,QA Analyst,ready for retest
+DEF-0051,REQ-0162,EXE-002,critical,source reconciliation,BA testing,False,2026-07-03,45,Data Engineer,ready for retest
+DEF-0052,REQ-0050,OPS-001,high,layout variance,production,True,2026-07-01,54,QA Analyst,ready for retest
+DEF-0053,REQ-0074,FIN-002,medium,missing field,developer QA,False,2026-07-14,40,QA Analyst,ready for retest
+DEF-0054,REQ-0191,FIN-002,high,security scope,UAT,False,2026-07-11,39,Data Engineer,in remediation
+DEF-0055,REQ-0053,COM-002,high,incorrect aggregation,developer QA,False,2026-07-12,47,QA Analyst,in remediation
+DEF-0056,REQ-0097,FIN-001,low,layout variance,spec review,False,2026-07-08,12,Program SME,closed
+DEF-0057,REQ-0040,PRG-002,medium,missing field,developer QA,False,2026-07-01,3,BA,closed
+DEF-0058,REQ-0179,COM-001,high,prompt mismatch,production,True,2026-07-09,42,Data Engineer,in remediation
+DEF-0059,REQ-0227,COM-001,low,layout variance,BA testing,False,2026-07-08,32,Cognos Developer,ready for retest
+DEF-0060,REQ-0015,PRG-001,low,source reconciliation,spec review,False,2026-07-10,9,Cognos Developer,in remediation
+DEF-0061,REQ-0073,COM-002,medium,source reconciliation,developer QA,False,2026-07-14,7,Data Engineer,in remediation
+DEF-0062,REQ-0108,EXE-002,high,incorrect aggregation,spec review,False,2026-07-06,48,Program SME,open
+DEF-0063,REQ-0040,PRG-002,high,missing field,production,True,2026-07-14,27,Program SME,closed
+DEF-0064,REQ-0022,COM-001,medium,incorrect aggregation,spec review,False,2026-07-05,8,BA,open
+DEF-0065,REQ-0241,COM-002,medium,missing field,BA testing,False,2026-07-10,22,BA,open
+DEF-0066,REQ-0155,EXE-001,medium,source reconciliation,spec review,False,2026-07-05,34,BA,open
+DEF-0067,REQ-0309,OPS-002,low,incorrect aggregation,developer QA,False,2026-07-13,21,Cognos Developer,ready for retest
+DEF-0068,REQ-0015,PRG-001,high,missing field,developer QA,False,2026-07-10,32,Data Engineer,ready for retest
+DEF-0069,REQ-0181,COM-001,medium,incorrect aggregation,developer QA,False,2026-07-02,49,QA Analyst,open
+DEF-0070,REQ-0051,OPS-001,medium,layout variance,spec review,False,2026-07-03,48,QA Analyst,in remediation
+DEF-0071,REQ-0099,EXE-002,medium,prompt mismatch,developer QA,False,2026-07-06,27,QA Analyst,open
+DEF-0072,REQ-0051,OPS-001,medium,incorrect aggregation,UAT,False,2026-07-01,13,Data Engineer,in remediation
+DEF-0073,REQ-0226,OPS-002,low,source reconciliation,spec review,False,2026-07-11,28,Cognos Developer,ready for retest
+DEF-0074,REQ-0195,OPS-001,medium,security scope,developer QA,False,2026-07-06,30,QA Analyst,in remediation
+DEF-0075,REQ-0209,EXE-002,high,missing field,BA testing,False,2026-07-06,45,BA,closed
+DEF-0076,REQ-0057,COM-002,low,layout variance,developer QA,False,2026-07-14,6,Program SME,ready for retest
+DEF-0077,REQ-0148,OPS-001,medium,layout variance,spec review,False,2026-07-13,14,BA,ready for retest
+DEF-0078,REQ-0253,PRG-001,medium,missing field,UAT,False,2026-07-05,27,Data Engineer,closed
+DEF-0079,REQ-0308,OPS-002,medium,source reconciliation,BA testing,False,2026-07-04,20,Program SME,in remediation
+DEF-0080,REQ-0284,PRG-001,low,security scope,BA testing,False,2026-07-12,21,Program SME,in remediation
+DEF-0081,REQ-0036,FIN-001,high,security scope,BA testing,False,2026-07-04,31,Cognos Developer,open
+DEF-0082,REQ-0252,PRG-001,critical,source reconciliation,spec review,False,2026-07-10,31,Program SME,closed
+DEF-0083,REQ-0268,FIN-001,medium,source reconciliation,spec review,False,2026-07-04,1,BA,in remediation
+DEF-0084,REQ-0203,FIN-002,high,security scope,spec review,False,2026-07-08,55,Cognos Developer,open
+DEF-0085,REQ-0187,FIN-001,low,incorrect aggregation,production,True,2026-07-05,18,Data Engineer,in remediation
+DEF-0086,REQ-0305,COM-002,high,security scope,production,True,2026-07-02,34,BA,in remediation
+DEF-0087,REQ-0218,PRG-003,high,source reconciliation,UAT,False,2026-07-01,48,Data Engineer,ready for retest
+DEF-0088,REQ-0205,COM-001,medium,prompt mismatch,UAT,False,2026-07-02,19,QA Analyst,closed
+DEF-0089,REQ-0249,PRG-001,medium,layout variance,BA testing,False,2026-07-06,36,Cognos Developer,closed
+DEF-0090,REQ-0056,COM-002,high,missing field,BA testing,False,2026-07-09,102,Program SME,closed
+DEF-0091,REQ-0119,FIN-002,medium,source reconciliation,developer QA,False,2026-07-14,8,BA,open
+DEF-0092,REQ-0028,FIN-001,critical,missing field,production,True,2026-07-02,22,Program SME,open
+DEF-0093,REQ-0092,FIN-001,high,security scope,BA testing,False,2026-07-07,33,Cognos Developer,ready for retest
+DEF-0094,REQ-0319,FIN-001,high,layout variance,spec review,False,2026-07-03,42,BA,closed
+DEF-0095,REQ-0239,COM-002,low,incorrect aggregation,BA testing,False,2026-07-04,48,Program SME,closed
+DEF-0096,REQ-0259,COM-002,low,prompt mismatch,BA testing,False,2026-07-06,23,QA Analyst,open
+DEF-0097,REQ-0017,PRG-001,medium,security scope,production,True,2026-07-08,33,BA,closed
+DEF-0098,REQ-0231,COM-001,medium,prompt mismatch,UAT,False,2026-07-04,18,Program SME,closed
+DEF-0099,REQ-0019,COM-001,medium,missing field,developer QA,False,2026-07-05,3,QA Analyst,ready for retest
+DEF-0100,REQ-0085,PRG-002,medium,security scope,UAT,False,2026-07-07,22,Cognos Developer,ready for retest
+DEF-0101,REQ-0200,PRG-002,low,security scope,production,True,2026-07-02,26,BA,closed
+DEF-0102,REQ-0284,PRG-001,medium,source reconciliation,UAT,False,2026-07-03,10,Program SME,in remediation
+DEF-0103,REQ-0260,COM-002,low,missing field,UAT,False,2026-07-12,13,Data Engineer,closed
+DEF-0104,REQ-0303,COM-002,high,security scope,BA testing,False,2026-07-04,35,Data Engineer,ready for retest
+DEF-0105,REQ-0032,FIN-001,critical,missing field,production,True,2026-07-09,41,QA Analyst,open
+DEF-0106,REQ-0066,FIN-003,medium,prompt mismatch,production,True,2026-07-05,44,Data Engineer,open
+DEF-0107,REQ-0175,COM-001,medium,security scope,production,True,2026-07-10,7,BA,closed
+DEF-0108,REQ-0177,COM-001,medium,prompt mismatch,UAT,False,2026-07-09,16,Data Engineer,open
+DEF-0109,REQ-0126,FIN-003,low,incorrect aggregation,developer QA,False,2026-07-03,24,Data Engineer,open
+DEF-0110,REQ-0034,FIN-001,medium,prompt mismatch,spec review,False,2026-07-12,15,Data Engineer,in remediation
+DEF-0111,REQ-0011,EXE-001,high,layout variance,BA testing,False,2026-07-09,40,BA,closed
+DEF-0112,REQ-0217,PRG-003,medium,layout variance,UAT,False,2026-07-05,2,Data Engineer,open
+DEF-0113,REQ-0241,COM-002,low,layout variance,spec review,False,2026-07-03,14,Data Engineer,closed
+DEF-0114,REQ-0293,PRG-003,high,security scope,BA testing,False,2026-07-06,31,QA Analyst,open
+DEF-0115,REQ-0251,PRG-001,high,missing field,production,True,2026-07-11,31,Cognos Developer,ready for retest
+DEF-0116,REQ-0255,FIN-001,medium,layout variance,BA testing,False,2026-07-12,24,Cognos Developer,ready for retest
+DEF-0117,REQ-0187,FIN-001,low,security scope,developer QA,False,2026-07-01,13,Program SME,open
+DEF-0118,REQ-0275,FIN-003,high,incorrect aggregation,BA testing,False,2026-07-06,53,Data Engineer,open
+DEF-0119,REQ-0153,EXE-001,low,layout variance,UAT,False,2026-07-05,27,Cognos Developer,open
+DEF-0120,REQ-0297,EXE-002,high,missing field,BA testing,False,2026-07-13,43,Data Engineer,open
+DEF-0121,REQ-0291,OPS-002,high,layout variance,production,True,2026-07-11,31,Program SME,closed
+DEF-0122,REQ-0108,EXE-002,medium,prompt mismatch,spec review,False,2026-07-08,21,Data Engineer,ready for retest
+DEF-0123,REQ-0222,EXE-002,medium,source reconciliation,BA testing,False,2026-07-11,13,Cognos Developer,closed
+DEF-0124,REQ-0206,EXE-002,high,prompt mismatch,UAT,False,2026-07-09,40,QA Analyst,in remediation
+DEF-0125,REQ-0010,FIN-002,high,source reconciliation,developer QA,False,2026-07-09,58,QA Analyst,closed
+DEF-0126,REQ-0110,PRG-002,medium,source reconciliation,UAT,False,2026-07-04,61,Data Engineer,closed
+DEF-0127,REQ-0290,OPS-002,high,source reconciliation,spec review,False,2026-07-08,26,QA Analyst,in remediation
+DEF-0128,REQ-0187,FIN-001,low,security scope,developer QA,False,2026-07-14,27,Cognos Developer,in remediation
+DEF-0129,REQ-0154,EXE-001,low,security scope,production,True,2026-07-08,15,Program SME,ready for retest
+DEF-0130,REQ-0033,FIN-001,critical,source reconciliation,developer QA,False,2026-07-13,54,Program SME,ready for retest
+DEF-0131,REQ-0147,OPS-001,medium,source reconciliation,developer QA,False,2026-07-11,11,Data Engineer,in remediation
+DEF-0132,REQ-0208,EXE-002,medium,incorrect aggregation,spec review,False,2026-07-13,19,Cognos Developer,in remediation
+DEF-0133,REQ-0015,PRG-001,low,incorrect aggregation,BA testing,False,2026-07-02,22,Program SME,closed
+DEF-0134,REQ-0287,FIN-003,medium,security scope,UAT,False,2026-07-12,35,BA,in remediation
+DEF-0135,REQ-0082,COM-001,low,prompt mismatch,developer QA,False,2026-07-04,62,BA,ready for retest
+DEF-0136,REQ-0143,EXE-001,medium,source reconciliation,developer QA,False,2026-07-04,8,BA,closed
+DEF-0137,REQ-0011,EXE-001,low,missing field,spec review,False,2026-07-12,17,Data Engineer,ready for retest
+DEF-0138,REQ-0033,FIN-001,high,security scope,BA testing,False,2026-07-07,56,BA,closed
+DEF-0139,REQ-0072,COM-002,low,incorrect aggregation,spec review,False,2026-07-11,16,QA Analyst,open
+DEF-0140,REQ-0268,FIN-001,medium,source reconciliation,production,True,2026-07-13,68,QA Analyst,ready for retest
+DEF-0141,REQ-0255,FIN-001,medium,missing field,developer QA,False,2026-07-01,13,QA Analyst,open
+DEF-0142,REQ-0161,EXE-002,low,prompt mismatch,UAT,False,2026-07-14,23,Cognos Developer,closed
+DEF-0143,REQ-0112,PRG-002,medium,incorrect aggregation,spec review,False,2026-07-14,23,Cognos Developer,in remediation
+DEF-0144,REQ-0141,EXE-002,low,security scope,UAT,False,2026-07-08,22,Data Engineer,open
+DEF-0145,REQ-0252,PRG-001,medium,layout variance,BA testing,False,2026-07-09,11,BA,ready for retest
+DEF-0146,REQ-0280,PRG-002,high,security scope,UAT,False,2026-07-11,36,Cognos Developer,ready for retest
+DEF-0147,REQ-0075,FIN-002,medium,prompt mismatch,UAT,False,2026-07-08,12,Data Engineer,ready for retest
+DEF-0148,REQ-0011,EXE-001,medium,source reconciliation,spec review,False,2026-07-01,13,BA,in remediation
+DEF-0149,REQ-0130,EXE-002,low,layout variance,UAT,False,2026-07-02,21,Data Engineer,ready for retest
+DEF-0150,REQ-0063,PRG-001,high,layout variance,developer QA,False,2026-07-04,31,Program SME,closed
+DEF-0151,REQ-0005,EXE-002,high,security scope,BA testing,False,2026-07-10,37,Data Engineer,open
+DEF-0152,REQ-0121,FIN-002,high,prompt mismatch,developer QA,False,2026-07-13,30,Cognos Developer,closed
+DEF-0153,REQ-0163,EXE-002,low,source reconciliation,UAT,False,2026-07-06,44,BA,ready for retest
+DEF-0154,REQ-0042,OPS-002,low,security scope,UAT,False,2026-07-06,20,Program SME,ready for retest
+DEF-0155,REQ-0217,PRG-003,low,missing field,developer QA,False,2026-07-03,11,Data Engineer,open
+DEF-0156,REQ-0181,COM-001,low,security scope,BA testing,False,2026-07-05,21,Program SME,open
+DEF-0157,REQ-0027,FIN-001,high,source reconciliation,developer QA,False,2026-07-12,30,Program SME,in remediation
+DEF-0158,REQ-0002,EXE-002,high,security scope,developer QA,False,2026-07-13,31,Data Engineer,ready for retest
+DEF-0159,REQ-0295,PRG-001,medium,missing field,spec review,False,2026-07-03,8,Cognos Developer,in remediation
+DEF-0160,REQ-0265,FIN-002,medium,source reconciliation,developer QA,False,2026-07-07,32,QA Analyst,closed
+DEF-0161,REQ-0164,FIN-001,medium,security scope,UAT,False,2026-07-01,4,Cognos Developer,ready for retest
+DEF-0162,REQ-0089,EXE-002,medium,source reconciliation,BA testing,False,2026-07-07,9,Data Engineer,in remediation
+DEF-0163,REQ-0044,OPS-002,high,security scope,BA testing,False,2026-07-11,36,Cognos Developer,closed
+DEF-0164,REQ-0194,OPS-001,high,layout variance,developer QA,False,2026-07-01,57,BA,open
+DEF-0165,REQ-0286,FIN-003,low,source reconciliation,production,True,2026-07-01,49,QA Analyst,in remediation
+DEF-0166,REQ-0046,COM-002,low,security scope,production,True,2026-07-14,19,Cognos Developer,ready for retest
+DEF-0167,REQ-0087,FIN-003,medium,missing field,UAT,False,2026-07-06,13,QA Analyst,closed
+DEF-0168,REQ-0308,OPS-002,medium,prompt mismatch,developer QA,False,2026-07-06,16,BA,ready for retest
+DEF-0169,REQ-0088,FIN-003,high,layout variance,spec review,False,2026-07-10,71,BA,closed
+DEF-0170,REQ-0233,PRG-001,medium,source reconciliation,UAT,False,2026-07-02,5,BA,in remediation
+DEF-0171,REQ-0105,EXE-002,medium,incorrect aggregation,BA testing,False,2026-07-01,5,Data Engineer,closed
+DEF-0172,REQ-0196,OPS-001,low,incorrect aggregation,UAT,False,2026-07-07,4,Cognos Developer,in remediation
+DEF-0173,REQ-0145,EXE-001,low,source reconciliation,developer QA,False,2026-07-14,13,Program SME,in remediation
+DEF-0174,REQ-0210,EXE-002,medium,incorrect aggregation,spec review,False,2026-07-04,35,Data Engineer,ready for retest
+DEF-0175,REQ-0121,FIN-002,medium,layout variance,UAT,False,2026-07-11,3,Cognos Developer,ready for retest
+DEF-0176,REQ-0299,EXE-002,high,source reconciliation,UAT,False,2026-07-02,60,BA,open
+DEF-0177,REQ-0241,COM-002,low,incorrect aggregation,BA testing,False,2026-07-12,58,Program SME,in remediation
+DEF-0178,REQ-0197,OPS-001,high,source reconciliation,production,True,2026-07-11,45,Program SME,ready for retest
+DEF-0179,REQ-0038,FIN-001,high,missing field,spec review,False,2026-07-11,48,BA,ready for retest
+DEF-0180,REQ-0121,FIN-002,low,security scope,BA testing,False,2026-07-09,17,QA Analyst,open
+DEF-0181,REQ-0003,PRG-003,medium,prompt mismatch,UAT,False,2026-07-07,7,Data Engineer,closed
+DEF-0182,REQ-0190,FIN-002,medium,incorrect aggregation,spec review,False,2026-07-08,62,QA Analyst,in remediation
+DEF-0183,REQ-0134,OPS-001,medium,incorrect aggregation,UAT,False,2026-07-05,7,Data Engineer,closed
+DEF-0184,REQ-0068,FIN-003,medium,missing field,BA testing,False,2026-07-04,18,QA Analyst,closed
+DEF-0185,REQ-0073,COM-002,low,prompt mismatch,spec review,False,2026-07-01,44,Data Engineer,open
+DEF-0186,REQ-0066,FIN-003,high,security scope,BA testing,False,2026-07-06,55,Data Engineer,closed
+DEF-0187,REQ-0145,EXE-001,low,prompt mismatch,BA testing,False,2026-07-10,31,QA Analyst,ready for retest
+DEF-0188,REQ-0224,EXE-001,medium,incorrect aggregation,BA testing,False,2026-07-02,40,Program SME,in remediation
+DEF-0189,REQ-0285,PRG-001,high,source reconciliation,production,True,2026-07-02,32,Program SME,open
+DEF-0190,REQ-0097,FIN-001,high,incorrect aggregation,spec review,False,2026-07-07,39,Cognos Developer,in remediation
+DEF-0191,REQ-0019,COM-001,low,security scope,BA testing,False,2026-07-08,15,Cognos Developer,closed
+DEF-0192,REQ-0224,EXE-001,high,missing field,UAT,False,2026-07-04,34,BA,closed
+DEF-0193,REQ-0183,COM-002,high,source reconciliation,UAT,False,2026-07-04,45,Program SME,closed
+DEF-0194,REQ-0058,OPS-002,low,source reconciliation,developer QA,False,2026-07-03,37,BA,ready for retest
+DEF-0195,REQ-0048,COM-002,low,incorrect aggregation,BA testing,False,2026-07-06,56,Cognos Developer,in remediation
+DEF-0196,REQ-0261,COM-002,low,prompt mismatch,developer QA,False,2026-07-10,17,QA Analyst,open
+DEF-0197,REQ-0270,FIN-003,high,layout variance,developer QA,False,2026-07-12,26,Program SME,open
+DEF-0198,REQ-0127,PRG-002,medium,security scope,spec review,False,2026-07-08,32,Data Engineer,open
+DEF-0199,REQ-0146,OPS-001,medium,source reconciliation,spec review,False,2026-07-09,17,Program SME,ready for retest
+DEF-0200,REQ-0303,COM-002,low,missing field,BA testing,False,2026-07-03,10,Cognos Developer,open
+DEF-0201,REQ-0042,OPS-002,medium,security scope,UAT,False,2026-07-10,24,Program SME,ready for retest
+DEF-0202,REQ-0305,COM-002,medium,source reconciliation,spec review,False,2026-07-02,32,Data Engineer,open
+DEF-0203,REQ-0319,FIN-001,high,security scope,BA testing,False,2026-07-04,31,QA Analyst,in remediation
+DEF-0204,REQ-0109,PRG-002,high,missing field,BA testing,False,2026-07-07,49,Data Engineer,open
+DEF-0205,REQ-0037,FIN-001,medium,layout variance,UAT,False,2026-07-01,32,BA,closed
+DEF-0206,REQ-0131,EXE-002,low,incorrect aggregation,developer QA,False,2026-07-06,22,Program SME,open
+DEF-0207,REQ-0011,EXE-001,medium,incorrect aggregation,production,True,2026-07-13,34,Cognos Developer,closed
+DEF-0208,REQ-0207,EXE-002,high,prompt mismatch,developer QA,False,2026-07-09,35,BA,ready for retest
+DEF-0209,REQ-0252,PRG-001,high,security scope,BA testing,False,2026-07-01,55,QA Analyst,in remediation
+DEF-0210,REQ-0184,COM-002,critical,source reconciliation,spec review,False,2026-07-01,40,Data Engineer,in remediation
+DEF-0211,REQ-0251,PRG-001,medium,security scope,UAT,False,2026-07-10,59,Program SME,ready for retest
+DEF-0212,REQ-0289,OPS-002,medium,layout variance,UAT,False,2026-07-05,20,BA,closed
+DEF-0213,REQ-0189,FIN-002,low,layout variance,developer QA,False,2026-07-12,22,Program SME,closed
+DEF-0214,REQ-0048,COM-002,low,missing field,BA testing,False,2026-07-07,0,Program SME,in remediation
+DEF-0215,REQ-0080,COM-001,low,security scope,spec review,False,2026-07-12,19,Data Engineer,closed
+DEF-0216,REQ-0224,EXE-001,high,missing field,UAT,False,2026-07-05,46,Data Engineer,in remediation
+DEF-0217,REQ-0066,FIN-003,high,source reconciliation,BA testing,False,2026-07-08,45,Cognos Developer,closed
+DEF-0218,REQ-0152,EXE-001,high,layout variance,spec review,False,2026-07-13,33,QA Analyst,open
+DEF-0219,REQ-0024,FIN-002,high,layout variance,spec review,False,2026-07-12,36,QA Analyst,closed
+DEF-0220,REQ-0212,FIN-001,high,missing field,UAT,False,2026-07-01,37,QA Analyst,ready for retest
+DEF-0221,REQ-0182,COM-001,low,prompt mismatch,spec review,False,2026-07-10,28,QA Analyst,open
+DEF-0222,REQ-0059,OPS-002,low,source reconciliation,UAT,False,2026-07-13,5,Cognos Developer,in remediation
+DEF-0223,REQ-0202,FIN-002,low,missing field,spec review,False,2026-07-09,8,Program SME,ready for retest
+DEF-0224,REQ-0161,EXE-002,medium,layout variance,production,True,2026-07-04,19,Program SME,closed
+DEF-0225,REQ-0320,FIN-001,medium,prompt mismatch,BA testing,False,2026-07-04,16,Cognos Developer,in remediation
+DEF-0226,REQ-0095,FIN-001,medium,missing field,BA testing,False,2026-07-12,16,BA,closed
+DEF-0227,REQ-0274,FIN-003,low,missing field,spec review,False,2026-07-01,22,Program SME,open
+DEF-0228,REQ-0007,EXE-002,medium,incorrect aggregation,UAT,False,2026-07-12,21,Program SME,closed
+DEF-0229,REQ-0309,OPS-002,low,source reconciliation,production,True,2026-07-01,20,Program SME,ready for retest
+DEF-0230,REQ-0317,FIN-002,medium,layout variance,BA testing,False,2026-07-11,14,Program SME,ready for retest
+DEF-0231,REQ-0045,OPS-002,medium,incorrect aggregation,developer QA,False,2026-07-12,17,BA,in remediation
+DEF-0232,REQ-0058,OPS-002,low,missing field,production,True,2026-07-09,22,Cognos Developer,open
+DEF-0233,REQ-0108,EXE-002,high,security scope,developer QA,False,2026-07-06,27,Cognos Developer,closed
+DEF-0234,REQ-0276,FIN-003,medium,incorrect aggregation,spec review,False,2026-07-10,7,Data Engineer,closed
+DEF-0235,REQ-0076,FIN-002,medium,security scope,production,True,2026-07-12,9,Program SME,open
+DEF-0236,REQ-0060,OPS-002,high,incorrect aggregation,production,True,2026-07-06,38,Cognos Developer,closed
+DEF-0237,REQ-0249,PRG-001,high,security scope,spec review,False,2026-07-01,27,Program SME,in remediation
+DEF-0238,REQ-0104,EXE-002,medium,prompt mismatch,UAT,False,2026-07-02,19,BA,ready for retest
+DEF-0239,REQ-0005,EXE-002,medium,missing field,UAT,False,2026-07-05,29,Program SME,closed
+DEF-0240,REQ-0297,EXE-002,medium,layout variance,BA testing,False,2026-07-14,22,BA,closed
+DEF-0241,REQ-0205,COM-001,high,security scope,UAT,False,2026-07-13,36,Cognos Developer,open
+DEF-0242,REQ-0271,COM-002,low,missing field,production,True,2026-07-08,28,Program SME,ready for retest
+DEF-0243,REQ-0284,PRG-001,critical,missing field,BA testing,False,2026-07-11,54,Program SME,closed
+DEF-0244,REQ-0060,OPS-002,low,security scope,BA testing,False,2026-07-06,18,Program SME,closed
+DEF-0245,REQ-0011,EXE-001,high,incorrect aggregation,production,True,2026-07-02,32,Data Engineer,in remediation
+DEF-0246,REQ-0241,COM-002,critical,prompt mismatch,UAT,False,2026-07-10,70,Cognos Developer,in remediation
+DEF-0247,REQ-0301,PRG-002,high,source reconciliation,BA testing,False,2026-07-01,68,QA Analyst,closed
+DEF-0248,REQ-0068,FIN-003,high,prompt mismatch,production,True,2026-07-12,38,Program SME,closed
+DEF-0249,REQ-0185,COM-002,low,security scope,developer QA,False,2026-07-12,29,QA Analyst,in remediation
+DEF-0250,REQ-0145,EXE-001,medium,source reconciliation,spec review,False,2026-07-08,7,Program SME,in remediation
+DEF-0251,REQ-0089,EXE-002,medium,incorrect aggregation,developer QA,False,2026-07-13,62,QA Analyst,closed
+DEF-0252,REQ-0052,OPS-001,medium,security scope,UAT,False,2026-07-11,16,Data Engineer,in remediation
+DEF-0253,REQ-0108,EXE-002,medium,layout variance,spec review,False,2026-07-07,6,BA,ready for retest
+DEF-0254,REQ-0134,OPS-001,high,prompt mismatch,production,True,2026-07-11,27,Cognos Developer,in remediation
+DEF-0255,REQ-0258,FIN-001,medium,missing field,production,True,2026-07-13,3,BA,ready for retest
+DEF-0256,REQ-0221,EXE-002,medium,missing field,developer QA,False,2026-07-13,33,BA,in remediation
+DEF-0257,REQ-0250,PRG-001,low,prompt mismatch,BA testing,False,2026-07-09,22,Data Engineer,open
+DEF-0258,REQ-0286,FIN-003,critical,prompt mismatch,developer QA,False,2026-07-11,39,QA Analyst,open
+DEF-0259,REQ-0026,FIN-001,medium,security scope,UAT,False,2026-07-03,9,BA,open
+DEF-0260,REQ-0313,COM-001,critical,layout variance,production,True,2026-07-05,28,BA,open
+DEF-0261,REQ-0260,COM-002,high,missing field,production,True,2026-07-02,47,Cognos Developer,open
+DEF-0262,REQ-0106,EXE-002,medium,prompt mismatch,developer QA,False,2026-07-12,6,Data Engineer,closed
+DEF-0263,REQ-0260,COM-002,medium,security scope,spec review,False,2026-07-03,22,Cognos Developer,ready for retest
+DEF-0264,REQ-0172,EXE-002,medium,incorrect aggregation,spec review,False,2026-07-08,37,Cognos Developer,closed
+DEF-0265,REQ-0213,FIN-001,medium,missing field,developer QA,False,2026-07-04,13,Program SME,ready for retest
+DEF-0266,REQ-0147,OPS-001,low,layout variance,developer QA,False,2026-07-14,72,BA,ready for retest
+DEF-0267,REQ-0191,FIN-002,medium,source reconciliation,UAT,False,2026-07-08,33,Data Engineer,in remediation
+DEF-0268,REQ-0078,COM-002,medium,layout variance,UAT,False,2026-07-03,12,Cognos Developer,in remediation
+DEF-0269,REQ-0220,EXE-002,high,security scope,UAT,False,2026-07-13,31,Program SME,ready for retest
+DEF-0270,REQ-0016,PRG-001,medium,security scope,developer QA,False,2026-07-09,10,BA,open
+DEF-0271,REQ-0044,OPS-002,medium,prompt mismatch,production,True,2026-07-04,9,Data Engineer,closed
+DEF-0272,REQ-0085,PRG-002,high,security scope,spec review,False,2026-07-05,37,Program SME,open
+DEF-0273,REQ-0078,COM-002,high,layout variance,spec review,False,2026-07-02,30,QA Analyst,ready for retest
+DEF-0274,REQ-0215,FIN-001,medium,security scope,production,True,2026-07-10,15,QA Analyst,ready for retest
+DEF-0275,REQ-0161,EXE-002,low,prompt mismatch,spec review,False,2026-07-01,59,Data Engineer,in remediation
+DEF-0276,REQ-0207,EXE-002,critical,security scope,production,True,2026-07-08,118,Cognos Developer,closed
+DEF-0277,REQ-0177,COM-001,low,source reconciliation,UAT,False,2026-07-07,16,Cognos Developer,ready for retest
+DEF-0278,REQ-0044,OPS-002,low,missing field,BA testing,False,2026-07-04,18,Program SME,in remediation
+DEF-0279,REQ-0267,FIN-001,high,layout variance,BA testing,False,2026-07-12,33,Cognos Developer,open
+DEF-0280,REQ-0262,COM-002,medium,layout variance,BA testing,False,2026-07-04,56,QA Analyst,ready for retest
+DEF-0281,REQ-0082,COM-001,high,missing field,spec review,False,2026-07-03,36,QA Analyst,ready for retest
+DEF-0282,REQ-0124,FIN-003,medium,prompt mismatch,UAT,False,2026-07-07,23,QA Analyst,open
+DEF-0283,REQ-0031,FIN-001,high,prompt mismatch,BA testing,False,2026-07-09,90,QA Analyst,ready for retest
+DEF-0284,REQ-0064,PRG-001,medium,missing field,spec review,False,2026-07-08,57,Program SME,ready for retest
+DEF-0285,REQ-0294,PRG-001,high,source reconciliation,spec review,False,2026-07-12,47,Program SME,ready for retest
+DEF-0286,REQ-0121,FIN-002,high,source reconciliation,developer QA,False,2026-07-02,37,Data Engineer,ready for retest
+DEF-0287,REQ-0146,OPS-001,high,source reconciliation,developer QA,False,2026-07-07,47,Program SME,in remediation
+DEF-0288,REQ-0054,COM-002,critical,prompt mismatch,developer QA,False,2026-07-04,39,Data Engineer,closed
+DEF-0289,REQ-0051,OPS-001,low,incorrect aggregation,UAT,False,2026-07-14,7,Program SME,open
+DEF-0290,REQ-0048,COM-002,critical,missing field,UAT,False,2026-07-12,36,Cognos Developer,closed
+DEF-0291,REQ-0110,PRG-002,low,security scope,spec review,False,2026-07-14,16,Data Engineer,closed
+DEF-0292,REQ-0302,PRG-002,low,layout variance,UAT,False,2026-07-07,12,Data Engineer,closed
+DEF-0293,REQ-0217,PRG-003,high,security scope,UAT,False,2026-07-07,37,Program SME,in remediation
+DEF-0294,REQ-0074,FIN-002,low,layout variance,developer QA,False,2026-07-02,6,Program SME,closed
+DEF-0295,REQ-0067,FIN-003,high,source reconciliation,spec review,False,2026-07-14,28,Cognos Developer,closed
+DEF-0296,REQ-0243,EXE-001,low,missing field,developer QA,False,2026-07-05,20,QA Analyst,ready for retest
+DEF-0297,REQ-0061,OPS-002,medium,layout variance,UAT,False,2026-07-01,5,BA,open
+DEF-0298,REQ-0190,FIN-002,medium,layout variance,BA testing,False,2026-07-12,12,BA,in remediation
+DEF-0299,REQ-0061,OPS-002,high,prompt mismatch,BA testing,False,2026-07-07,40,Data Engineer,ready for retest
+DEF-0300,REQ-0151,PRG-003,medium,security scope,spec review,False,2026-07-02,22,Cognos Developer,in remediation
+DEF-0301,REQ-0302,PRG-002,low,security scope,production,True,2026-07-11,39,BA,ready for retest
+DEF-0302,REQ-0146,OPS-001,medium,incorrect aggregation,developer QA,False,2026-07-12,36,Program SME,open
+DEF-0303,REQ-0063,PRG-001,low,layout variance,BA testing,False,2026-07-09,27,BA,open
+DEF-0304,REQ-0214,FIN-001,medium,security scope,BA testing,False,2026-07-09,24,QA Analyst,closed
+DEF-0305,REQ-0173,EXE-002,medium,security scope,UAT,False,2026-07-07,15,QA Analyst,in remediation
+DEF-0306,REQ-0071,COM-002,medium,layout variance,UAT,False,2026-07-10,4,Program SME,closed
+DEF-0307,REQ-0077,COM-002,low,source reconciliation,BA testing,False,2026-07-10,19,BA,closed
+DEF-0308,REQ-0199,PRG-002,high,incorrect aggregation,production,True,2026-07-12,39,Program SME,ready for retest
+DEF-0309,REQ-0277,OPS-001,high,missing field,UAT,False,2026-07-11,41,Data Engineer,open
+DEF-0310,REQ-0085,PRG-002,medium,source reconciliation,spec review,False,2026-07-04,18,QA Analyst,ready for retest
+DEF-0311,REQ-0288,FIN-003,high,source reconciliation,spec review,False,2026-07-04,33,QA Analyst,open
+DEF-0312,REQ-0099,EXE-002,low,layout variance,spec review,False,2026-07-03,10,QA Analyst,in remediation
+DEF-0313,REQ-0244,EXE-001,medium,layout variance,spec review,False,2026-07-14,26,BA,in remediation
+DEF-0314,REQ-0010,FIN-002,medium,prompt mismatch,developer QA,False,2026-07-10,26,Cognos Developer,closed
+DEF-0315,REQ-0044,OPS-002,medium,layout variance,production,True,2026-07-08,17,QA Analyst,ready for retest
+DEF-0316,REQ-0206,EXE-002,medium,layout variance,spec review,False,2026-07-01,12,Program SME,open
+DEF-0317,REQ-0175,COM-001,high,security scope,production,True,2026-07-02,38,Cognos Developer,closed
+DEF-0318,REQ-0013,EXE-001,medium,layout variance,BA testing,False,2026-07-10,45,Program SME,ready for retest
+DEF-0319,REQ-0047,COM-002,medium,missing field,spec review,False,2026-07-12,19,QA Analyst,in remediation
+DEF-0320,REQ-0147,OPS-001,medium,incorrect aggregation,developer QA,False,2026-07-06,1,Data Engineer,open
+DEF-0321,REQ-0079,COM-002,low,prompt mismatch,UAT,False,2026-07-04,11,Cognos Developer,open
+DEF-0322,REQ-0315,FIN-002,low,prompt mismatch,developer QA,False,2026-07-06,9,BA,open
+DEF-0323,REQ-0153,EXE-001,low,security scope,spec review,False,2026-07-10,32,Data Engineer,in remediation
+DEF-0324,REQ-0212,FIN-001,high,prompt mismatch,BA testing,False,2026-07-12,49,Program SME,open
+DEF-0325,REQ-0027,FIN-001,medium,incorrect aggregation,developer QA,False,2026-07-05,16,QA Analyst,in remediation
+DEF-0326,REQ-0253,PRG-001,high,layout variance,UAT,False,2026-07-07,43,BA,ready for retest
+DEF-0327,REQ-0032,FIN-001,medium,prompt mismatch,UAT,False,2026-07-10,9,QA Analyst,closed
+DEF-0328,REQ-0034,FIN-001,high,security scope,spec review,False,2026-07-13,32,Program SME,in remediation
+DEF-0329,REQ-0010,FIN-002,low,prompt mismatch,spec review,False,2026-07-10,15,Cognos Developer,in remediation
+DEF-0330,REQ-0156,FIN-002,medium,layout variance,UAT,False,2026-07-09,32,Program SME,open
+DEF-0331,REQ-0257,FIN-001,high,incorrect aggregation,developer QA,False,2026-07-14,38,Data Engineer,in remediation
+DEF-0332,REQ-0126,FIN-003,high,layout variance,production,True,2026-07-05,23,Program SME,closed
+DEF-0333,REQ-0022,COM-001,medium,missing field,UAT,False,2026-07-01,9,QA Analyst,ready for retest
+DEF-0334,REQ-0086,PRG-002,high,missing field,spec review,False,2026-07-12,26,Program SME,ready for retest
+DEF-0335,REQ-0307,FIN-001,low,prompt mismatch,UAT,False,2026-07-11,6,Data Engineer,in remediation
+DEF-0336,REQ-0300,PRG-002,critical,layout variance,BA testing,False,2026-07-13,34,BA,in remediation
